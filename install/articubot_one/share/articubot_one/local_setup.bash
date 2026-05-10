@@ -1,0 +1,1 @@
+/home/fadlan/Documents/Vision-Heroes-2026/articubot_one/build/articubot_one/ament_cmake_environment_hooks/local_setup.bash
